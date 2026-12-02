@@ -1,21 +1,21 @@
 # This is a large heading.
 This is a paragraph. Text goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 Ayaki Yamazaki
-# This is a medium heading.
+## This is a medium heading.
 This is another paragraph. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
-# This is a small heading.
+### This is a small heading.
 This is another paragraph. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
-This is a large heading.
+### This is a large heading.
 * This text is italic.*
 
 **This text is bold.**
 
 # This text is bold and italic!
 
-This is a large heading.
-# Task 2
+### This is a large heading.
+### Task 2
 Here's an unordered list, with:
 
 One item
@@ -40,7 +40,7 @@ def foo():
     if not bar:
         return True
 
-# Task 3
+### Task 3
 Kismet Black Cat
 
 Here's a link!
