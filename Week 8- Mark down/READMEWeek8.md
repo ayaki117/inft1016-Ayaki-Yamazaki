@@ -8,7 +8,7 @@ This is another paragraph. Lorem ipsum dolor sit amet, consectetur adipiscing el
 This is another paragraph. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 This is a large heading.
-# This text is italic.
+This text is italic.
 
 # This text is bold.
 
@@ -39,3 +39,8 @@ Format this text as code.
 def foo():
     if not bar:
         return True
+
+# Task 3
+Kismet Black Cat
+
+Here's a link!
