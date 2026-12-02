@@ -7,15 +7,15 @@ This is another paragraph. Lorem ipsum dolor sit amet, consectetur adipiscing el
 ### This is a small heading.
 This is another paragraph. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
-### This is a large heading.
-* This text is italic.*
+# This is a large heading.
+*This text is italic.*  
 
 **This text is bold.**
 
-# This text is bold and italic!
+*_This text is bold and italic_*
 
-### This is a large heading.
-### Task 2
+# This is a large heading.
+
 Here's an unordered list, with:
 
 One item
