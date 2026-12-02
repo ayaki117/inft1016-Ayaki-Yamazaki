@@ -8,9 +8,9 @@ This is another paragraph. Lorem ipsum dolor sit amet, consectetur adipiscing el
 This is another paragraph. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 This is a large heading.
-This text is italic.
+* This text is italic.*
 
-# This text is bold.
+**This text is bold.**
 
 # This text is bold and italic!
 
