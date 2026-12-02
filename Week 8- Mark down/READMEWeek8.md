@@ -44,3 +44,8 @@ def foo():
 Kismet Black Cat
 
 Here's a link!
+
+**Number	Color	Size**
+1	Red	Small
+2	Blue	Medium
+3	Green	Large
